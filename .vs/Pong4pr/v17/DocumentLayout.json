@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\game\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\game\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\game\\bonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\game\\bonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|c:\\users\\alina\\desktop\\unityy\\pong4pr\\assets\\scripts\\game\\ball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\game\\ball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\ui\\resultsui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\resultsui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\game\\resultsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\game\\resultsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\ui\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\ui\\scoreboardui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\scoreboardui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\ui\\menuui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\menuui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\game\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\game\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\network\\roomlisting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\network\\roomlisting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\network\\photonlauncher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\network\\photonlauncher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\game\\goaltrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\game\\goaltrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\game\\globaleventmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\game\\globaleventmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\assets\\scripts\\game\\playerpaddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE4E574C-D171-0E57-DFE6-FB8AF0939EF1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\game\\playerpaddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ball.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\Ball.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Game\\Ball.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\Ball.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Game\\Ball.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T21:33:41.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PlayerPaddle.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\PlayerPaddle.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Game\\PlayerPaddle.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\PlayerPaddle.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Game\\PlayerPaddle.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T21:22:25.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GoalTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\GoalTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Game\\GoalTrigger.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\GoalTrigger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Game\\GoalTrigger.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T23:37:20.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MenuManager.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\UI\\MenuManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\MenuManager.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\UI\\MenuManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\MenuManager.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:56:55.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ScoreboardUI.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\UI\\ScoreboardUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\ScoreboardUI.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\UI\\ScoreboardUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\ScoreboardUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:25:06.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResultsData.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\ResultsData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Game\\ResultsData.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\ResultsData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Game\\ResultsData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:21:43.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResultsUI.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\UI\\ResultsUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\ResultsUI.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\UI\\ResultsUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\ResultsUI.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:11:34.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuUI.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\UI\\MenuUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\MenuUI.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\UI\\MenuUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\MenuUI.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:11:31.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Game\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Game\\PlayerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:11:19.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GlobalEventManager.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\GlobalEventManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Game\\GlobalEventManager.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\GlobalEventManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Game\\GlobalEventManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:11:15.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Game\\GameManager.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Game\\GameManager.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAADwv2wAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:11:09.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bonus.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\Bonus.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Game\\Bonus.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Game\\Bonus.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Game\\Bonus.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:11:04.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoomListing.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Network\\RoomListing.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Network\\RoomListing.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Network\\RoomListing.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Network\\RoomListing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:10:36.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PhotonLauncher.cs",
+              "DocumentMoniker": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Network\\PhotonLauncher.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Network\\PhotonLauncher.cs",
+              "ToolTip": "C:\\Users\\Alina\\Desktop\\unityy\\Pong4pr\\Assets\\Scripts\\Network\\PhotonLauncher.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Network\\PhotonLauncher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:10:29.07Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
